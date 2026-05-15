@@ -1,0 +1,132 @@
+body {
+  background-color: #a50922;
+  padding: 20px
+}
+
+p {
+  color: black;
+  font-size: 20px;
+  text-indent: 50px;
+  
+}
+h1 {
+  font-weight: bold;
+  color: #000000;
+text-decoration:underline;
+  text-align: center;
+}
+
+h2{
+  font-size: 30px;
+}
+ol{
+  text-align: center
+}
+
+.backHome{
+  color: black;
+}
+
+.image1{
+  width: 192px;
+  height: 256px;
+  border: 10px #ffffff;
+  border-style: double;
+}
+
+.image2{
+  width: 273px;
+  height: 184px; 
+  border: 5px;
+  border-color: gold;
+  border-style: dashed;
+}
+.image3{
+  width: 240px;
+  height: 183px;
+  border: 10px;
+  border-color: darkseagreen;
+  border-style: solid;
+
+}
+.image4{
+  width: 192px;
+  height: 256px;
+  border: 15px;
+  border-color: goldenrod;
+  border-style: double;
+  
+}
+.image5{
+  width: 228px;
+  height: 165px;
+  border: 10px;
+  border-color: silver;
+  border-style: double;
+
+}
+.image6{
+  width: 192px;
+  height: 256px;
+  border: 5px;
+  border-color: skyblue;
+  border-style: dashed;
+
+}
+
+.captainAmerica{
+  background: #ffffff;
+  font-family: sans-serif;
+  color: #2c2ed9;
+  border-style: solid;
+  border-width: 5px;
+  padding: 5px;
+    
+}
+.ironMan{
+  font-family: monospace;
+  background-color: gold;
+color: white;
+  border-style: solid;
+  border-width: 5px;
+  padding: 5px;
+}
+.hulk{
+  background-color: darkseagreen;
+  color: darkgreen;
+  font-family:inherit;
+  border-style: solid;
+  border-width: 5px;
+  padding: 5px;
+}
+.ironMan2{
+  background-color: goldenrod;
+  font-family: monospace;
+  align-content: center;
+  border-style: solid;
+  border-width: 5px;
+  padding: 5px;
+}
+
+.thor{
+  background-color: silver;
+  font-family: fantasy;
+  border-style: solid;
+  border-width: 5px;
+  padding: 5px;
+  border-color: #938b8b;
+}
+
+.avengers{
+  background-color: skyblue;
+  font-family: cursive;
+  border-style: solid;
+  border-width: 5px;
+  padding: 5px;
+  border-color: cadetblue;
+}
+.citations{
+  font-family: inherit;
+  font-size: 12px;
+  text-align: center;
+}

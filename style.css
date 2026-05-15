@@ -1,0 +1,17 @@
+body {
+  background-color: #f9f1e6;
+  padding: 20px
+}
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+  color: #c21414;
+  text-align:center;
+}
+
+ol{
+  justify-content: center;
+  
+}
